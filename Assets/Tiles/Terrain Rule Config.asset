@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f82c5ec61fe985346b4ae505d680bc03, type: 3}
+  m_Name: Terrain Rule Config
+  m_EditorClassIdentifier: 
+  m_entries:
+  - terrainType: 0
+    itemSpawnChance: 10
+    monsterEncounterChance: 10
+    emptyChance: 80
+    staminaCostPerStep: 5
+  - terrainType: 1
+    itemSpawnChance: 20
+    monsterEncounterChance: 10
+    emptyChance: 70
+    staminaCostPerStep: 2
+  - terrainType: 2
+    itemSpawnChance: 20
+    monsterEncounterChance: 20
+    emptyChance: 60
+    staminaCostPerStep: 3
+  - terrainType: 3
+    itemSpawnChance: 30
+    monsterEncounterChance: 30
+    emptyChance: 40
+    staminaCostPerStep: 4
+  m_itemPool:
+  - {fileID: 11400000, guid: 3485abcb8e078bc47bc6a5dd0ba1f005, type: 2}
+  - {fileID: 11400000, guid: 6eef379d59fdda544b0777d11dd950c2, type: 2}
+  - {fileID: 11400000, guid: 0fec52edfa5cd2a48ac7ff50894a3229, type: 2}
+  - {fileID: 11400000, guid: cd5ef3c01df0d3c40baf78b79579bc33, type: 2}
+  - {fileID: 11400000, guid: 938a75511ea4a4f4e9b14874cf222188, type: 2}
+  - {fileID: 11400000, guid: 081d3456266e18e45bbff6038592d6a6, type: 2}
+  - {fileID: 11400000, guid: b38bda81c8e44634396ca96c742dc205, type: 2}
+  - {fileID: 11400000, guid: 9a60ec2e551bbf24daa65c7d3b7e2bc3, type: 2}
+  - {fileID: 11400000, guid: 82347434402005b4da6db4ad43790438, type: 2}
+  - {fileID: 11400000, guid: dbe3e141c971b5e44a8f0ce6642edacf, type: 2}
+  - {fileID: 11400000, guid: 5eb14e6059e787044940d9fbe6e070eb, type: 2}
+  - {fileID: 11400000, guid: bfcc7ae75bf2b2240adf14d70b9c94d7, type: 2}
+  - {fileID: 11400000, guid: a7e15ed5fa4be4e4ab60dcf151aa4848, type: 2}
+  - {fileID: 11400000, guid: 6cb4f68806a4b6e4ca0373dd02f71e55, type: 2}
+  - {fileID: 11400000, guid: 50c55d47492b81f4a9d764999f8f4e9e, type: 2}
+  m_monsterPool:
+  - {fileID: 11400000, guid: 587c06b292a8dcd49a139576742e5beb, type: 2}
+  - {fileID: 11400000, guid: e4f8e2a9792048543b73b15c1ee8d29c, type: 2}
+  - {fileID: 11400000, guid: 506db379a56457c44b5b6cd2388baef8, type: 2}
+  - {fileID: 11400000, guid: a71069127375ee345991ff5a85684f0e, type: 2}
+  - {fileID: 11400000, guid: 9df0577c6e6362d4e8c3e468e9c01814, type: 2}
+  - {fileID: 11400000, guid: 0d76da766b871564099ec66942c14461, type: 2}

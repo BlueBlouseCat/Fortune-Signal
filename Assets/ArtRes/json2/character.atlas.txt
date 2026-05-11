@@ -1,0 +1,44 @@
+character.png
+size:1072,580
+filter:Linear,Linear
+pma:true
+body
+bounds:507,312,266,255
+offsets:140,0,406,255
+rotate:90
+head
+bounds:2,30,548,503
+offsets:1,1,550,505
+rotate:90
+left foot
+bounds:664,161,168,149
+left leg
+bounds:507,143,155,167
+offsets:2,1,158,274
+left thigh
+bounds:764,408,130,170
+offsets:1,38,132,209
+leftarm
+bounds:958,61,79,153
+offsets:1,6,82,160
+lefthand
+bounds:507,7,134,177
+rotate:90
+pelvis
+bounds:834,216,208,99
+offsets:1,1,211,101
+right arm
+bounds:764,317,89,139
+offsets:1,5,91,146
+rotate:90
+right hand
+bounds:838,48,118,166
+right leg
+bounds:686,2,150,157
+offsets:1,1,152,260
+right thigh
+bounds:905,327,123,165
+offsets:2,1,126,168
+rotate:90
+rightfoot
+bounds:896,452,171,126

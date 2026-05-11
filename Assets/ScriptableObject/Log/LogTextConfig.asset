@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d81d1b2900640c419347dc6ef329959, type: 3}
+  m_Name: LogTextConfig
+  m_EditorClassIdentifier: 
+  lines:
+  - This is a "veteran"? My grandma has more Stamina (STA) when she's fighting for
+    discounted eggs.
+  - Totally scripted. How is the signal this clear on a deserted island?
+  - Boring show. Crank up the difficulty! I want to see predators!
+  - He looks so exhausted. Do the elites really not care about human life?
+  - "My money\u2019s on him not lasting through tonight\u2019s storm."
+  - You really think that's a signal tracker? It's your electronic headstone.
+  - Why hasn't his HP dropped yet? Is the production team getting lazy? Crank it
+    up!
+  - 9.9/10 for that trip. 0.1 deducted because his HP didn't drop.
+  - Stop hunting the signal! Go find a berry and dance; I'll tip you a rocket!
+  - Help, does he really think that manual is for survival? It's a script, bro.
+  - Hang in there, Bell! Think about the prize money; you can pay off everything!
+  - Bell can earn so much prize money just by doing some promotional events and acting;
+    I'm so jealous!
+  - Didn't Bell know that escape signals only exist in the mountains? Haha.
+  - I heard that these survival shows just drop important weapons in the forest;
+    it's all for the sake of the show. Hilarious!
+  - It's difficult to fake things in plains, so there probably isn't much to see.
+  - The fish in this river are so fat! I really want to eat them. The ecosystem is
+    amazing; it could be a food show.
+  - That's ridiculous! You need to find a signal in the mountains to identify the
+    destination. No normal person could live that long. It's obviously fake.
+  randomPick: 1
+  noRepeatUntilCycle: 1

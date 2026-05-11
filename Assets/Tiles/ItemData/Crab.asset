@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4edaa51e9d564505960bc4801892ba12, type: 3}
+  m_Name: Crab
+  m_EditorClassIdentifier: 
+  m_triggerTerrains: 02000000
+  m_blockTerrains: 030000000100000000000000
+  m_encounterRewards:
+  - attributeType: 0
+    delta: 10
+    m_grantTag: []
+    m_blockTag: []
+  - attributeType: 2
+    delta: 20
+    m_grantTag: []
+    m_blockTag: []
+  - attributeType: 1
+    delta: 20
+    m_grantTag: []
+    m_blockTag: []
+  - attributeType: 7
+    delta: 30
+    m_grantTag: []
+    m_blockTag: []
+  m_displayName: Crab
+  m_sprite: {fileID: 21300000, guid: 001329f8aa5db9b4bb9447e21cc9fc8f, type: 3}

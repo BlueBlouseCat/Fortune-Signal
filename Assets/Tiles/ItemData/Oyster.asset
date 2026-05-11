@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4edaa51e9d564505960bc4801892ba12, type: 3}
+  m_Name: Oyster
+  m_EditorClassIdentifier: 
+  m_triggerTerrains: 02000000
+  m_blockTerrains: 000000000100000003000000
+  m_encounterRewards:
+  - attributeType: 0
+    delta: 10
+    m_grantTag: []
+    m_blockTag: []
+  - attributeType: 1
+    delta: 40
+    m_grantTag: []
+    m_blockTag: []
+  - attributeType: 7
+    delta: 30
+    m_grantTag: []
+    m_blockTag: []
+  m_displayName: Oyster
+  m_sprite: {fileID: 21300000, guid: 3867ea30d1d0ebd47a065f27fcd8be29, type: 3}
